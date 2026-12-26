@@ -98,6 +98,7 @@ A curated list of awesome Model Context Protocol (MCP) servers. MCP is an open p
 See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to help manage, configure, and work with MCP servers.
 
 <br />
+- [Stealthified MCP](https://github.com/BernathYoni/stealthified-mcp) - MCP server for [Stealthified](https://stealthified.com) providing 13-language AI text humanization and built-in GPTZero AI detection.
 
 ## 📂 <a name="file-systems"></a>File Systems
 
